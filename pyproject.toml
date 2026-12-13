@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ast-context-slicer"
+version = "1.0.0"
+description = "Zero-dependency AST & structural code slicer MCP server for AI coding agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "jolds8888-blip", email = "jolds8888-blip@users.noreply.github.com" }]
+
+[project.scripts]
+ast-slicer = "ast_slicer.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

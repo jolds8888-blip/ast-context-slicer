@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ast_slicer": {
+      "command": "python3",
+      "args": ["-m", "ast_slicer.mcp_server", "--data-dir=${PLUGIN_DATA}"],
+      "env": {
+        "PYTHONPATH": "${PLUGIN_ROOT}/src"
+      }
+    }
+  }
+}

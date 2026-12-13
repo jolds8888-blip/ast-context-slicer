@@ -1,0 +1,13 @@
+{
+  "name": "ast-context-slicer",
+  "description": "Zero-dependency AST & multi-language structural MCP server that slices symbols instead of whole files to cut LLM token burn by 70-85%",
+  "author": {
+    "name": "jolds8888-blip",
+    "url": "https://github.com/jolds8888-blip"
+  },
+  "homepage": "https://github.com/jolds8888-blip/ast-context-slicer",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jolds8888-blip/ast-context-slicer"
+  }
+}
